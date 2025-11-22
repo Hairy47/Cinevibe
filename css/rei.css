@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #111;
+    color: #f2f2f2;
+}
+
+header {
+    background: #222;
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    border-bottom: 2px solid #e50914;
+}
+
+.search-box {
+    display: flex;
+    width: 300px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 8px 12px;
+    border: none;
+    background: #f85656;
+    color: rgb(0, 0, 0);
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #ff4f4f;
+}
+
+.right {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+}
+img {
+    height: 480px; ;
+    width: 1100px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 2px solid #e50914;
+}
+
+.img {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    text-align: center;
+}
+
+.img h1 {
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    color: #e50914;
+}
+
+.comentarios {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+}
+
+.comentarios textarea {
+    padding: 10px;
+    border: 1px solid #ece5e5;
+    border-radius: 8px;
+    resize: vertical;
+    font-size: 16px;
+    color: #111;
+}
+
+.comentarios button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.comentarios button:hover {
+    background: #555;
+}
+
+.comentario-box {
+    width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #eeeeee;
+    border-radius: 10px;
+    border: 1px solid #e20a0a;
+    font-size: 16px;
+    line-height: 1.4;
+    font-family: Arial;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}

@@ -1,0 +1,160 @@
+:root {
+    --primary-color: #e50914;
+    --background-color: #111;
+    --text-color: #f2f2f2;
+    --header-background: #222;
+    --nav-background: #181818;
+    --content-background: #1c1c1c;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #111;
+    color: #f2f2f2;
+}
+
+header {
+    background: #222;
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    border-bottom: 2px solid #e50914;
+}
+
+nav {
+    background: #181818;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #e50914;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e50914;
+}
+
+.conteudo {
+    flex: 3;
+}
+
+.filme {
+    background: #1c1c1c;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 4px solid #e50914;
+    border-radius: 4px;
+}
+
+.filme h2 {
+    margin: 0;
+    color: #e50914;
+}
+
+.filme p {
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+aside {
+    flex: 1;
+    background: #1c1c1c;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+aside h3 {
+    margin-top: 0;
+    color: #e50914;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 2px solid #e50914;
+}
+.img {
+    display: flex;
+    gap: 50px;
+    height: 248px;
+    width: 186px;
+    align-self: center;
+}
+.search-box {
+    display: flex;
+    width: 300px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 8px 12px;
+    border: none;
+    background: #f85656;
+    color: white;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #ff4f4f;
+}
+
+.container {
+    display: inline-block;
+    padding: 10px;
+}
+
+.neongenesis{
+    background-color: #1c1c1c;
+    height: 350px;
+    width: 350px;
+}
+
+.title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.cardimg {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 4px;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+footer {
+    margin-top: 50px;
+}
+
+.right {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+}
+
+.img {
+    padding: 30px;
+}
